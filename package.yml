@@ -1,5 +1,5 @@
 package: community.lazycat.app.chinese-poetry-api
-version: 0.8.0
+version: 0.9.0
 name: 诗泉
 description: "高性能中国古诗词 API 服务，支持 REST、GraphQL 和简繁体中文"
 homepage: https://github.com/palemoky/chinese-poetry-api
